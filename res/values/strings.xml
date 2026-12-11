@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Luna Update</string>
+    <string name="watch_desc">Starts Luna Update when Luna asks the Play Store to update itself.</string>
+</resources>
